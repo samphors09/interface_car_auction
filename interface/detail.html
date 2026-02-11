@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail</title>
+    <script src="https://kit.fontawesome.com/f8e1a90484.js" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  </head>
+<body style="background:#f5f7fa; margin:0; padding:0;">
+         <!-- Navbar -->
+            <nav class="navbar navbar-expand-lg fixed-top" style="background-color:#083753; z-index:1000; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
+                <div class="container-fluid">
+                    <a class="navbar-brand d-flex align-items-center" href="dashboatd.html" style="color: white; font-weight: bold; font-size: 1.5rem;">
+                        <img src="./img/kkmfi.png" alt="Logo" style="height: 40px; width: auto; margin-right: 10px;">
+                    </a>
+                    <!-- Mobile Menu Toggle -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                            style="border-color: rgba(255,255,255,0.5);">
+                        <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+                    </button>
+                    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                        <!-- Desktop Menu - Hidden on mobile -->
+                        <ul class="navbar-nav d-none d-lg-flex" style="margin-right: 20px;">
+                            <li class="nav-item">
+                                <a class="nav-link" href="dashboatd.html" style="color: white; font-weight: 500;">Dashboard</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="home.html" style="color: white; font-weight: 500;">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="about.html" style="color: white; font-weight: 500;">About</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="contact.html" style="color: white; font-weight: 500;">Contact</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#" style="color: white; font-weight: 500;">Vehicles</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#" style="color: white; font-weight: 500;">Auctions</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#" style="color: white; font-weight: 500;">Bidders</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#" style="color: white; font-weight: 500;">Analytics</a>
+                            </li>
+                        </ul>
+                        
+                        <!-- Mobile Menu - Only shows in collapsed navbar on mobile -->
+                        <div class="d-lg-none mt-3 pt-3 border-top border-secondary">
+                            <h6 class="text-white mb-3">Menu</h6>
+                            <ul class="navbar-nav">
+                                <li class="nav-item mb-2">
+                                    <a class="nav-link d-flex align-items-center" href="#" style="color: white; background: rgba(255,255,255,0.1); border-radius: 8px; padding: 10px 15px;">
+                                        <i class="fas fa-tachometer-alt me-2"></i> Dashboard
+                                    </a>
+                                </li>
+                                <li class="nav-item mb-2">
+                                    <a class="nav-link d-flex align-items-center" href="home.html" style="color: white; padding: 10px 15px;">
+                                        <i class="fas fa-home me-2"></i> Home
+                                    </a>
+                                </li>
+                                <li class="nav-item mb-2">
+                                    <a class="nav-link d-flex align-items-center" href="#" style="color: white; padding: 10px 15px;">
+                                        <i class="fas fa-car me-2"></i> Vehicles
+                                    </a>
+                                </li>
+                                <li class="nav-item mb-2">
+                                    <a class="nav-link d-flex align-items-center" href="#" style="color: white; padding: 10px 15px;">
+                                        <i class="fas fa-gavel me-2"></i> Auctions
+                                    </a>
+                                </li>
+                                <li class="nav-item mb-2">
+                                    <a class="nav-link d-flex align-items-center" href="#" style="color: white; padding: 10px 15px;">
+                                        <i class="fas fa-users me-2"></i> Bidders
+                                    </a>
+                                </li>
+                                <li class="nav-item mb-2">
+                                    <a class="nav-link d-flex align-items-center" href="#" style="color: white; padding: 10px 15px;">
+                                        <i class="fas fa-chart-line me-2"></i> Analytics
+                                    </a>
+                                </li>
+                                <li class="nav-item mb-2">
+                                    <a class="nav-link d-flex align-items-center" href="#" style="color: white; padding: 10px 15px;">
+                                        <i class="fas fa-cog me-2"></i> Settings
+                                    </a>
+                                </li>
+                                <li class="nav-item mb-2">
+                                    <a class="nav-link d-flex align-items-center" href="#" style="color: white; padding: 10px 15px;">
+                                        <i class="fas fa-question-circle me-2"></i> Help & Support
+                                    </a>
+                                </li>
+                            </ul>
+                            
+                            <!-- Mobile Quick Stats -->
+                            <div class="mt-4 pt-3 border-top border-secondary">
+                                <h6 class="text-white mb-3">Quick Stats</h6>
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="text-white-50">Active Bidders</span>
+                                    <span class="text-white fw-bold">24</span>
+                                </div>
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="text-white-50">Live Auctions</span>
+                                    <span class="text-white fw-bold">18</span>
+                                </div>
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="text-white-50">Available Cars</span>
+                                    <span class="text-white fw-bold">42</span>
+                                </div>
+                                <div class="d-flex justify-content-between">
+                                    <span class="text-white-50">Revenue</span>
+                                    <span class="text-white fw-bold">$125K</span>
+                                </div>
+                            </div>
+                        </div>
+                        <form class="d-flex">
+                            <a href="#login-popup" class="btn btn-outline-light">Login</a>
+                        </form>
+                    </div>
+                </div>
+            </nav>
+
+        <!-- Main Carousel -->
+        <div id="mainCarousel" class="carousel slide" data-bs-ride="carousel" style="max-width:1000px; margin:40px auto 15px auto; border-radius:10px; overflow:hidden;">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+            <img src="https://imgd.aeplcdn.com/1920x1080/n/cw/ec/132513/7-series-exterior-right-front-three-quarter-3.jpeg?isig=0&q=80" 
+                class="d-block w-100" style="max-height:500px; object-fit:contain;">
+            </div>
+            <div class="carousel-item">
+            <img src="https://mediapool.bmwgroup.com/cache/P9/202204/P90458181/P90458181-the-new-bmw-i7-xdrive60-04-2022-600px.jpg" 
+                class="d-block w-100" style="max-height:500px; object-fit:contain;">
+            </div>
+            <div class="carousel-item">
+            <img src="https://stimg.cardekho.com/images/car-images/930x620/BMW/i7/11281/1702874272274/226_Mineral-White-metallic_c8c8c8.jpg?impolicy=resize&imwidth=420" 
+                class="d-block w-100" style="max-height:500px; object-fit:contain;">
+            </div>
+            <div class="carousel-item">
+            <img src="https://www.bmw.com.sg/content/dam/bmw/common/all-models/m-series/i7-m70/2025/bmw-7-series-i7-m70-modelfinder.png" 
+                class="d-block w-100" style="max-height:500px; object-fit:contain;">
+            </div>
+            <div class="carousel-item">
+            <img src="https://editorial.pxcrush.net/carsales/general/editorial/p90333086-highres.jpg?width=1024&height=682" 
+                class="d-block w-100" style="max-height:500px; object-fit:contain;">
+            </div>
+            <div class="carousel-item">
+            <img src="https://garirbazar.s3.amazonaws.com/uploads/picture/url/131835/big_with_watermark_bmw-730li-fully-loaded-khulna-bagerhat-16109.jpg" 
+                class="d-block w-100" style="max-height:500px; object-fit:contain;">
+            </div>
+            <div class="carousel-item">
+            <img src="https://autodesignmagazine.com/wp-content/uploads/2024/02/bmw_i16.png" 
+                class="d-block w-100" style="max-height:500px; object-fit:contain;">
+            </div>
+        </div>
+
+        <!-- Controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true" style="filter:invert(1); background-color:black; border-radius:50%;"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true" style="filter:invert(1); background-color:black; border-radius:50%;"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+        </div>
+        
+        <!-- Thumbnails horizontal scroll -->
+        <div style="overflow-x:auto; white-space:nowrap; gap:10px; max-width:1000px; margin:auto; padding:5px 0;">
+                <img src="https://imgd.aeplcdn.com/1920x1080/n/cw/ec/132513/7-series-exterior-right-front-three-quarter-3.jpeg?isig=0&q=80"
+                    data-bs-target="#mainCarousel" data-bs-slide-to="0"
+                    style="width:120px; height:80px; object-fit:contain; cursor:pointer; border-radius:6px; border:2px solid #083753; display:inline-block; margin-right:10px;">
+                    
+                <img src="https://mediapool.bmwgroup.com/cache/P9/202204/P90458181/P90458181-the-new-bmw-i7-xdrive60-04-2022-600px.jpg"
+                    data-bs-target="#mainCarousel" data-bs-slide-to="1"
+                    style="width:120px; height:80px; object-fit:contain; cursor:pointer; border-radius:6px; border:2px solid transparent; display:inline-block; margin-right:10px;">
+
+                <img src="https://stimg.cardekho.com/images/car-images/930x620/BMW/i7/11281/1702874272274/226_Mineral-White-metallic_c8c8c8.jpg?impolicy=resize&imwidth=420"
+                    data-bs-target="#mainCarousel" data-bs-slide-to="2"
+                    style="width:120px; height:80px; object-fit:contain; cursor:pointer; border-radius:6px; border:2px solid transparent; display:inline-block; margin-right:10px;">
+
+                <img src="https://www.bmw.com.sg/content/dam/bmw/common/all-models/m-series/i7-m70/2025/bmw-7-series-i7-m70-modelfinder.png"
+                    data-bs-target="#mainCarousel" data-bs-slide-to="3"
+                    style="width:120px; height:80px; object-fit:contain; cursor:pointer; border-radius:6px; border:2px solid transparent; display:inline-block; margin-right:10px;">
+
+                <img src="https://editorial.pxcrush.net/carsales/general/editorial/p90333086-highres.jpg?width=1024&height=682"
+                    data-bs-target="#mainCarousel" data-bs-slide-to="4"
+                    style="width:120px; height:80px; object-fit:contain; cursor:pointer; border-radius:6px; border:2px solid transparent; display:inline-block; margin-right:10px;">
+
+                <img src="https://garirbazar.s3.amazonaws.com/uploads/picture/url/131835/big_with_watermark_bmw-730li-fully-loaded-khulna-bagerhat-16109.jpg"
+                    data-bs-target="#mainCarousel" data-bs-slide-to="5"
+                    style="width:120px; height:80px; object-fit:contain; cursor:pointer; border-radius:6px; border:2px solid transparent; display:inline-block; margin-right:10px;">
+
+                <img src="https://autodesignmagazine.com/wp-content/uploads/2024/02/bmw_i16.png"
+                    data-bs-target="#mainCarousel" data-bs-slide-to="6"
+                    style="width:120px; height:80px; object-fit:contain; cursor:pointer; border-radius:6px; border:2px solid transparent; display:inline-block; margin-right:10px;">
+        </div>
+
+        <!-- detailword -->
+
+        <div class="my-5" style="display:flex; justify-content:space-between; align-items:flex-start; gap:20px; flex-wrap:wrap; max-width:900px; margin:auto;">
+
+                <div style="display:flex; flex-direction:column; gap:12px; flex:1; min-width:220px; max-width:300px;"
+                    class="mx-auto text-center">
+                
+                <div style="display:flex; align-items:center; gap:6px; justify-content:center;">
+                    <i class="fa fa-line-chart" aria-hidden="true" style="color:#ff6600;"></i>
+                    <p style="margin:0; font-size:13px; color:#555;">$14,800 - $18,730</p>
+                </div>
+
+                <div style="display:flex; align-items:center; gap:6px; justify-content:center;">
+                    <i class="far fa-clock" style="color:#0077cc;"></i>
+                    <p style="margin:0; font-size:13px; color:#777;">Thu 9 Oct, 16:00 GMT+2</p>
+                </div>
+
+                <div style="display:flex; align-items:center; gap:6px; justify-content:center;">
+                    <i class="fas fa-hourglass-half" style="color:#28a745;"></i>
+                    <p style="margin:0; font-size:13px; color:#28a745;">0d 9h 27m left</p>
+                </div>
+
+                <div style="padding:10px 15px; background-color:#f0f0f0; border:1px solid #e0e0e0; border-radius:8px; text-align:center; width:100%;">
+                    <p style="margin:0; font-size:13px; color:#555;">Current Bid</p>
+                    <p style="margin:0; font-size:22px; font-weight:bold;">$11,700</p>
+                </div>
+            </div>
+                <!--description -->
+                <div style="flex:2; min-width:250px; max-width:600px; display:flex; flex-direction:column; gap:8px;"
+                        class="mx-auto text-center">
+                    <h4 style="margin:0; color:#2c3e50;">2025 Luxury Sedan - Premium Edition</h4>
+                    <p style="margin:0; font-size:13px; color:#555; line-height:1.4;">
+                        This premium luxury sedan features state-of-the-art technology, premium leather interior, and has only 5,000 miles. The vehicle is in excellent condition with a complete service history maintained by certified technicians.
+                    </p>
+                    <p style="margin:0; font-size:13px; color:#555; line-height:1.4;">
+                        Don't miss this exceptional opportunity to own a virtually new luxury vehicle at a significant fraction of the original retail price. Competitive bidding is expected from multiple interested buyers.
+                    </p>
+                </div>
+        </div>
+
+
+        <!-- footer -->
+        <footer style="width:100%; margin:0; padding:40px 20px; background-color:#f8f9fa; font-family:'Segoe UI', sans-serif; color:#333; box-sizing:border-box;"> 
+
+            <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-start; width:100%; margin:0; padding:0;">
+
+            <!-- Column 1 -->
+            <div style="flex:1 1 250px; text-align:center; margin-bottom:25px;">
+                <img src="./kkfooter.png" alt="kkfooter" style="width:100%; max-width:280px; height:auto; border-radius:8px;">
+            </div>
+
+            <!-- Column 2 -->
+            <div style="flex:1 1 220px; min-width:200px; margin-bottom:25px;">
+                <p style="font-weight:bold; font-size:20px; margin-bottom:12px; color:#083753;">Quick Links</p>
+                <ul style="list-style:none; padding:0; margin:0; line-height:1.9; font-size:16px;">
+                <li style="margin-bottom:5px;"><a href="#" style="color:#333; text-decoration:none;">Home</a></li>
+                <li style="margin-bottom:5px;"><a href="#" style="color:#333; text-decoration:none;">Product</a></li>
+                <li style="margin-bottom:5px;"><a href="#" style="color:#333; text-decoration:none;">About</a></li>
+                <li style="margin-bottom:5px;"><a href="#" style="color:#333; text-decoration:none;">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3 -->
+            <div style="flex:1 1 200px; min-width:200px; margin-bottom:25px;">
+                <p style="font-weight:bold; font-size:20px; margin-bottom:10px; color:#083753;">Our Services</p>
+                <ul style="list-style:none; padding:0; margin:0; line-height:1.8; font-size:16px;">
+                <li>Management Team</li>
+                <li>Organization Chart</li>
+                <li>Report</li>
+                <li>Customer Complaint</li>
+                <li>Career</li>
+                </ul>
+            </div>
+
+            <!-- Column 4 -->
+            <div style="flex:1.5 1 280px; min-width:250px; margin-bottom:25px;">
+                <p style="font-weight:bold; font-size:20px; margin-bottom:10px; color:#083753;">Contact Us</p>
+                <p style="font-size:16px; line-height:1.7; margin:0;">
+                KONGKEA CAPITAL MFI PLC.<br>
+                <strong>Email:</strong> info@kcmfi.com.kh<br>
+                <strong>Tel:</strong> 023 884 561 / 096 440 7777 / 010 872 797<br>
+                <strong>Address:</strong> Building No. S8_15, Ground Floor, 6th and 8th Floor, The Financial Street, 
+                Phum 7, Sangkat Veal Vong, Khan Prampir Meakkakra, Phnom Penh, Cambodia.<br>
+                <strong>Open:</strong> Monday to Friday (8:00 AM to 5:00 PM)
+                </p>
+                <div style="margin-top:15px; display:flex; gap:10px; flex-wrap:wrap;">
+                <i class="fa fa-facebook-official" style="font-size:22px; color:#083753;"></i>
+                <i class="fa fa-instagram" style="font-size:22px; color:#083753;"></i>
+                <i class="fa fa-linkedin-square" style="font-size:22px; color:#083753;"></i>
+                <i class="fa fa-telegram" style="font-size:22px; color:#083753;"></i>
+                </div>
+            </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div style="background-color:#083753; padding:15px 0; text-align:center; width:100%; margin-top:40px;">
+            <p style="color:#ffffff; font-size:15px; margin:0;">
+                Copyright © 2025 KONGKEA CAPITAL MFI PLC. All rights reserved.
+            </p>
+            </div>
+        </footer>
+
+        <!-- Bootstrap JS -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

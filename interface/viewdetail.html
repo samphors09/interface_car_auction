@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Auction Dashboard</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body style="background-color: #f8f9fa; overflow-x: hidden;">
+     <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top" style="background-color:#083753; z-index:1000; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
+        <div class="container-fluid">
+            <a class="navbar-brand d-flex align-items-center" href="dashboatd.html" style="color: white; font-weight: bold; font-size: 1.5rem;">
+                <img src="./img/kkmfi.png" alt="Logo" style="height: 40px; width: auto; margin-right: 10px;">
+            </a>
+            <!-- Mobile Menu Toggle -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                    style="border-color: rgba(255,255,255,0.5);">
+                <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <!-- Desktop Menu - Hidden on mobile -->
+                <ul class="navbar-nav d-none d-lg-flex" style="margin-right: 20px;">
+                    <li class="nav-item">
+                        <a class="nav-link" href="dashboatd.html" style="color: white; font-weight: 500;">Dashboard</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="home.html" style="color: white; font-weight: 500;">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html" style="color: white; font-weight: 500;">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html" style="color: white; font-weight: 500;">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" style="color: white; font-weight: 500;">Vehicles</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" style="color: white; font-weight: 500;">Auctions</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" style="color: white; font-weight: 500;">Bidders</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" style="color: white; font-weight: 500;">Analytics</a>
+                    </li>
+                </ul>
+                
+                <!-- Mobile Menu - Only shows in collapsed navbar on mobile -->
+                <div class="d-lg-none mt-3 pt-3 border-top border-secondary">
+                    <h6 class="text-white mb-3">Menu</h6>
+                    <ul class="navbar-nav">
+                        <li class="nav-item mb-2">
+                            <a class="nav-link d-flex align-items-center" href="#" style="color: white; background: rgba(255,255,255,0.1); border-radius: 8px; padding: 10px 15px;">
+                                <i class="fas fa-tachometer-alt me-2"></i> Dashboard
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link d-flex align-items-center" href="home.html" style="color: white; padding: 10px 15px;">
+                                <i class="fas fa-home me-2"></i> Home
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link d-flex align-items-center" href="#" style="color: white; padding: 10px 15px;">
+                                <i class="fas fa-car me-2"></i> Vehicles
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link d-flex align-items-center" href="#" style="color: white; padding: 10px 15px;">
+                                <i class="fas fa-gavel me-2"></i> Auctions
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link d-flex align-items-center" href="#" style="color: white; padding: 10px 15px;">
+                                <i class="fas fa-users me-2"></i> Bidders
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link d-flex align-items-center" href="#" style="color: white; padding: 10px 15px;">
+                                <i class="fas fa-chart-line me-2"></i> Analytics
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link d-flex align-items-center" href="#" style="color: white; padding: 10px 15px;">
+                                <i class="fas fa-cog me-2"></i> Settings
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link d-flex align-items-center" href="#" style="color: white; padding: 10px 15px;">
+                                <i class="fas fa-question-circle me-2"></i> Help & Support
+                            </a>
+                        </li>
+                    </ul>
+                    
+                    <!-- Mobile Quick Stats -->
+                    <div class="mt-4 pt-3 border-top border-secondary">
+                        <h6 class="text-white mb-3">Quick Stats</h6>
+                        <div class="d-flex justify-content-between mb-2">
+                            <span class="text-white-50">Active Bidders</span>
+                            <span class="text-white fw-bold">24</span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-2">
+                            <span class="text-white-50">Live Auctions</span>
+                            <span class="text-white fw-bold">18</span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-2">
+                            <span class="text-white-50">Available Cars</span>
+                            <span class="text-white fw-bold">42</span>
+                        </div>
+                        <div class="d-flex justify-content-between">
+                            <span class="text-white-50">Revenue</span>
+                            <span class="text-white fw-bold">$125K</span>
+                        </div>
+                    </div>
+                </div>
+                 <form class="d-flex">
+                    <a href="#login-popup" class="btn btn-outline-light">Login</a>
+                  </form>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid" style="padding: 0; margin-top: 70px;">
+        <div class="row" style="margin: 0;">
+            <!-- Main Content Area -->
+            <div class="col-12" style="padding: 15px;">
+                <!-- Seller Info -->
+                <div class="mb-3" style="padding: 0 15px;">
+                    <div style="font-size: 0.9rem; color: #6c757d; font-weight: 600;">SELLER: BRIDGECREST ACCEPTANCE</div>
+                    <div style="font-size: 1rem; color: #083753; font-weight: 600;">Bridgecrest</div>
+                </div>
+                
+                <!-- Main Content Row - Three Columns -->
+                <div class="row g-3">
+                    <!-- Left Column - Car Images (Smaller) -->
+                    <div class="col-lg-5">
+                        <!-- Main Carousel -->
+                        <div id="mainCarousel" class="carousel slide" data-bs-ride="carousel" style="border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="https://imgd.aeplcdn.com/1920x1080/n/cw/ec/132513/7-series-exterior-right-front-three-quarter-3.jpeg?isig=0&q=80" 
+                                        class="d-block w-100" style="height: 350px; object-fit: cover;">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="https://mediapool.bmwgroup.com/cache/P9/202204/P90458181/P90458181-the-new-bmw-i7-xdrive60-04-2022-600px.jpg" 
+                                        class="d-block w-100" style="height: 350px; object-fit: cover;">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="https://stimg.cardekho.com/images/car-images/930x620/BMW/i7/11281/1702874272274/226_Mineral-White-metallic_c8c8c8.jpg?impolicy=resize&imwidth=420" 
+                                        class="d-block w-100" style="height: 350px; object-fit: cover;">
+                                </div>
+                            </div>
+                            
+                            <!-- Controls -->
+                            <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true" style="filter: invert(1); background-color: rgba(0,0,0,0.5); border-radius: 50%; width: 40px; height: 40px;"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true" style="filter: invert(1); background-color: rgba(0,0,0,0.5); border-radius: 50%; width: 40px; height: 40px;"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                        
+                        <!-- Thumbnails -->
+                        <div class="mt-3" style="overflow-x: auto; white-space: nowrap;">
+                            <img src="https://imgd.aeplcdn.com/1920x1080/n/cw/ec/132513/7-series-exterior-right-front-three-quarter-3.jpeg?isig=0&q=80"
+                                data-bs-target="#mainCarousel" data-bs-slide-to="0"
+                                style="width: 100px; height: 70px; object-fit: cover; cursor: pointer; border-radius: 6px; border: 2px solid #083753; display: inline-block; margin-right: 8px;">
+                                
+                            <img src="https://mediapool.bmwgroup.com/cache/P9/202204/P90458181/P90458181-the-new-bmw-i7-xdrive60-04-2022-600px.jpg"
+                                data-bs-target="#mainCarousel" data-bs-slide-to="1"
+                                style="width: 100px; height: 70px; object-fit: cover; cursor: pointer; border-radius: 6px; border: 2px solid #e9ecef; display: inline-block; margin-right: 8px;">
+
+                            <img src="https://stimg.cardekho.com/images/car-images/930x620/BMW/i7/11281/1702874272274/226_Mineral-White-metallic_c8c8c8.jpg?impolicy=resize&imwidth=420"
+                                data-bs-target="#mainCarousel" data-bs-slide-to="2"
+                                style="width: 100px; height: 70px; object-fit: cover; cursor: pointer; border-radius: 6px; border: 2px solid #e9ecef; display: inline-block; margin-right: 8px;">
+
+                            <img src="https://www.bmw.com.sg/content/dam/bmw/common/all-models/m-series/i7-m70/2025/bmw-7-series-i7-m70-modelfinder.png"
+                                data-bs-target="#mainCarousel" data-bs-slide-to="3"
+                                style="width: 100px; height: 70px; object-fit: cover; cursor: pointer; border-radius: 6px; border: 2px solid #e9ecef; display: inline-block; margin-right: 8px;">
+
+                            <img src="https://editorial.pxcrush.net/carsales/general/editorial/p90333086-highres.jpg?width=1024&height=682"
+                                data-bs-target="#mainCarousel" data-bs-slide-to="4"
+                                style="width: 100px; height: 70px; object-fit: cover; cursor: pointer; border-radius: 6px; border: 2px solid #e9ecef; display: inline-block; margin-right: 8px;">
+
+                            <img src="https://garirbazar.s3.amazonaws.com/uploads/picture/url/131835/big_with_watermark_bmw-730li-fully-loaded-khulna-bagerhat-16109.jpg"
+                                data-bs-target="#mainCarousel" data-bs-slide-to="5"
+                                style="width: 100px; height: 70px; object-fit: cover; cursor: pointer; border-radius: 6px; border: 2px solid #e9ecef; display: inline-block; margin-right: 8px;">
+
+                            <img src="https://autodesignmagazine.com/wp-content/uploads/2024/02/bmw_i16.png"
+                                data-bs-target="#mainCarousel" data-bs-slide-to="6"
+                                style="width: 100px; height: 70px; object-fit: cover; cursor: pointer; border-radius: 6px; border: 2px solid #e9ecef; display: inline-block; margin-right: 8px;">
+                        </div>
+                    </div>
+                    
+                    <!-- Middle Column - Vehicle Information (Larger) -->
+                    <div class="col-lg-4">
+                        <div style="background-color: white; border-radius: 8px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); height: 100%;">
+                            <h6 style="color: #083753; font-weight: 700; margin-bottom: 15px;">BASIC INFO</h6>
+                            
+                            <div class="mb-3">
+                                <div style="font-weight: 600; color: #6c757d; font-size: 0.9rem;">Location countdown</div>
+                                <div style="color: #dc3545; font-weight: 700; font-size: 1.1rem;">1D 14H 38min</div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <div style="font-weight: 600; color: #6c757d; font-size: 0.9rem;">Lot number</div>
+                                <div style="color: #212529; font-size: 1rem;">85918515</div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <div style="font-weight: 600; color: #6c757d; font-size: 0.9rem;">VIN</div>
+                                <div style="color: #212529; font-size: 1rem;">WBXIG7CO615*****</div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <div style="font-weight: 600; color: #6c757d; font-size: 0.9rem;">Title code</div>
+                                <div style="color: #212529; font-size: 1rem;">CA-Certificate Of Title</div>
+                                <span style="color: #28a745; font-weight: 600; font-size: 1rem;">Clean Title</span>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <div style="font-weight: 600; color: #6c757d; font-size: 0.9rem;">Odometer</div>
+                                <div style="color: #212529; font-size: 1rem;">45,307 ml Actual</div>
+                            </div>
+                            
+                            <h6 style="color: #083753; font-weight: 700; margin-top: 25px; margin-bottom: 15px;">ENGINE & TRANSMISSION</h6>
+                            
+                            <div class="mb-3">
+                                <div style="font-weight: 600; color: #6c757d; font-size: 0.9rem;">Engine type</div>
+                                <div style="color: #212529; font-size: 1rem;">2.0L4 <span style="color: #007bff; cursor: pointer;">Listen to engine</span></div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <div style="font-weight: 600; color: #6c757d; font-size: 0.9rem;">Transmission</div>
+                                <div style="color: #212529; font-size: 1rem;">Automatic</div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <div style="font-weight: 600; color: #6c757d; font-size: 0.9rem;">Drive</div>
+                                <div style="color: #212529; font-size: 1rem;">Front-wheel Drive</div>
+                                <div style="color: #007bff; cursor: pointer; font-size: 0.9rem;">View undercarriage</div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <div style="font-weight: 600; color: #6c757d; font-size: 0.9rem;">Fuel</div>
+                                <div style="color: #212529; font-size: 1rem;">Gas</div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <div style="font-weight: 600; color: #6c757d; font-size: 0.9rem;">Keys</div>
+                                <div style="color: #212529; font-size: 1rem;">Yes</div>
+                            </div>
+                            
+                            <!-- Warning Box -->
+                            <div class="mt-4 p-3" style="background-color: #f8d7da; border-left: 4px solid #dc3545; border-radius: 4px;">
+                                <p class="mb-0" style="color: #721c24; font-size: 0.9rem;">
+                                    <strong>WARNING:</strong> operating, servicing and maintaining a passenger vehicle, pickup
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Right Column - Bidding Information (Larger) -->
+                    <div class="col-lg-3">
+                        <div style="background-color: white; border-radius: 8px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); height: 100%;">
+                            <!-- Current Bid -->
+                            <div class="mb-4">
+                                <div style="font-weight: 600; color: #6c757d; font-size: 0.9rem;">CURRENT BID</div>
+                                <div style="font-size: 2.2rem; font-weight: 700; color: #212529;">$60</div>
+                            </div>
+                            
+                            <!-- Minimum Bid -->
+                            <div class="mb-4">
+                                <div style="font-weight: 600; color: #6c757d; font-size: 0.9rem;">Minimum bid</div>
+                                <div style="font-size: 1.7rem; font-weight: 700; color: #212529;">$60</div>
+                                <div style="color: #6c757d; font-size: 0.8rem;">Seller reserve not yet met</div>
+                            </div>
+                            
+                            <!-- Monster Bid -->
+                            <div class="mb-4">
+                                <div style="font-weight: 600; color: #6c757d; font-size: 0.9rem;">
+                                    Monster bid <span style="color: #007bff; cursor: pointer;">(What is this?)</span>
+                                </div>
+                                <div style="font-size: 1.7rem; font-weight: 700; color: #212529;">$60</div>
+                                <div style="color: #28a745; font-weight: 600; font-size: 1rem;">Clean Title</div>
+                            </div>
+                            
+                            <!-- Max Bid -->
+                            <div class="mb-4">
+                                <div style="font-weight: 600; color: #6c757d; font-size: 0.9rem;">
+                                    Max bid <span style="color: #007bff; cursor: pointer;">(What is this?)</span>
+                                </div>
+                                <div style="font-size: 1.7rem; font-weight: 700; color: #212529;">$60</div>
+                            </div>
+                            
+                            <!-- TieBreaker -->
+                            <div class="mb-4 p-3" style="background-color: #e9ecef; border-radius: 6px;">
+                                <h6 style="color: #083753; font-weight: 700; margin-bottom: 10px;">TieBreaker</h6>
+                                <p style="color: #6c757d; font-size: 0.9rem; margin-bottom: 0;">
+                                    If you and another bidder have the same maximum bid, the tiebreaker will automatically add one bid increment for the bidder who activated the tiebreaker first.
+                                </p>
+                            </div>
+                            
+                            <!-- Bid Now Button -->
+                            <button class="btn w-100 py-3 mb-3" style="background-color: #ffc107; color: #212529; font-weight: 700; border-radius: 4px; font-size: 1.1rem;">
+                                <i class="fas fa-gavel me-2"></i> Bid now
+                            </button>
+                            
+                            <!-- Shipping Estimate -->
+                            <div class="mb-3">
+                                <div style="font-weight: 600; color: #6c757d; font-size: 0.9rem;">Shipping estimate</div>
+                                <button class="btn btn-outline-secondary w-100 mt-1 py-2" style="border-radius: 4px;">Check estimate</button>
+                            </div>
+                            
+                            <!-- Bidding Increment -->
+                            <div class="mb-3">
+                                <div style="font-weight: 600; color: #6c757d; font-size: 0.9rem;">Bidding increment</div>
+                                <div style="font-size: 1.7rem; font-weight: 700; color: #212529; text-align: center;">$10</div>
+                            </div>
+                            
+                            <!-- Eligibility -->
+                            <div class="mb-3">
+                                <div style="font-weight: 600; color: #6c757d; font-size: 0.9rem;">Eligibility</div>
+                                <button class="btn btn-outline-primary w-100 mt-1 py-2" style="border-radius: 4px;">Check now</button>
+                            </div>
+                            
+                            <!-- Legal Notice -->
+                            <div class="mt-4 p-3" style="border: 1px solid #e9ecef; border-radius: 4px;">
+                                <p style="color: #6c757d; font-size: 0.8rem; margin-bottom: 0;">
+                                    All bids are legally binding and all sales are final.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Footer -->
+    <footer class="py-3 text-center mt-4" style="background-color: #083753; color: white;">
+        <p class="mb-0" style="font-weight: 500;">© 2025 Car Auction System. All rights reserved.</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- <script>
+        // Simple script to highlight active thumbnail
+        document.addEventListener('DOMContentLoaded', function() {
+            const thumbnails = document.querySelectorAll('img[data-bs-slide-to]');
+            const carousel = document.getElementById('mainCarousel');
+            
+            thumbnails.forEach(thumb => {
+                thumb.addEventListener('click', function() {
+                    // Remove border from all thumbnails
+                    thumbnails.forEach(t => {
+                        t.style.border = '2px solid #e9ecef';
+                    });
+                    // Add border to clicked thumbnail
+                    this.style.border = '2px solid #083753';
+                });
+            });
+            
+            // Update active thumbnail when carousel slides
+            carousel.addEventListener('slid.bs.carousel', function() {
+                const activeIndex = Array.from(carousel.querySelectorAll('.carousel-item')).indexOf(carousel.querySelector('.carousel-item.active'));
+                
+                thumbnails.forEach((thumb, index) => {
+                    if (index === activeIndex) {
+                        thumb.style.border = '2px solid #083753';
+                    } else {
+                        thumb.style.border = '2px solid #e9ecef';
+                    }
+                });
+            });
+        });
+    </script> -->
+
+
+</body>
+</html>
